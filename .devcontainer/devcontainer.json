@@ -1,0 +1,6 @@
+{
+  "name": "Go API Starter",
+  "image": "golang:1.25-bookworm",
+  "forwardPorts": [8080],
+  "postCreateCommand": "go mod tidy"
+}
